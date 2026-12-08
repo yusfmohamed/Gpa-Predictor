@@ -1,0 +1,11 @@
+{
+  "semester": "Fall 2026/2027",
+  "model": "baseline_department_gpa",
+  "predicted_gpa": 3.4,
+  "likely_range": [
+    3.2,
+    3.6
+  ],
+  "current_cgpa": 3.29,
+  "projected_cgpa": 3.31
+}

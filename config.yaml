@@ -1,0 +1,34 @@
+paths:
+  raw_dir: data/raw
+  warehouse: warehouse/gpa.db
+  reports: reports/figures
+
+# raw file -> bronze table it is loaded into
+raw_files:
+  bronze_transcript: transcript_raw.csv
+  bronze_semester_summary: semester_summary_raw.csv
+  bronze_planned_courses: planned_courses_raw.csv
+
+grade_scale:
+  "A+": 4.0
+  "A": 4.0
+  "A-": 3.7
+  "B+": 3.3
+  "B": 3.0
+  "B-": 2.7
+  "C+": 2.3
+  "C": 2.0
+  "C-": 1.7
+  "D+": 1.3
+  "D": 1.0
+  "F": 0.0
+
+non_gpa_grades:
+  - Pass
+
+term_order:
+  Fall: 1
+  Spring: 2
+
+model:
+  random_state: 42
